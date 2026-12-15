@@ -1,47 +1,30 @@
-# Hi 👋
+# Hankyeol Kyung · 경한결
 
-I'm Hankyeol, an AI/agent engineer building systems for autonomy, memory, and human-AI collaboration.
+I’m an AI engineer in Seoul. At [Asleep](https://www.asleep.ai/en/home), I work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds and adjusts the room as you sleep.
 
-Currently @ **Asleep**, shipping AI-powered sleep products to real users.
+I also build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
 
-## What I work on
+[Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/keenranger) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
 
-### Product systems
-- Sleep analysis products in production
-- SleepHub, where AI meets devices and customer experience
-- Voice agents that interact with real users, not just demos
+## Projects
 
-### Agent systems
-- Internal skill libraries agents can actually use
-- Multi-agent orchestration for production workloads
-- End-to-end agent pipelines across backend, cloud infra, and product surfaces
+- **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
+- **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** is a preview of a glasses interface for ChatGPT Dot. Ask a question and read the reply on Even G2.
+- **[Open Wall](https://github.com/keenranger/open-wall)** combines photos taken from different corners of a room into a single view.
+- **[4anyone](https://github.com/keenranger/capstone_4anyone)** is an earlier C++ project that chooses when to shift a bicycle’s gears based on pedaling cadence.
 
-## What I'm interested in
+## From radio signals to sleep
 
-- **Agents as teammates**
-- **External memory / personal knowledge systems**
-- **The gap between agent demos and agent products**
-- **AI-native workflows that make information actually reusable**
+Before Asleep, I worked on indoor positioning at [TJLABS](https://www.tjlabscorp.com/). My [master’s thesis at Korea University](https://doi.org/10.23186/korea.000000269018.11009.0001379) explored a way to tell whether two people were near each other by comparing the Bluetooth signals their phones picked up. I studied manufacturing systems and design engineering at Northumbria University.
 
-## Current direction
-Lately I'm especially interested in how agents should work over explicit, local, file-based knowledge instead of opaque memory.
+Two questions from papers I co-authored still capture what draws me to this work.
 
-That includes:
-- personal AI agents
-- external memory / wiki-style systems
-- A2A protocols and multi-agent collaboration
-- tools that turn scattered context into reusable task context
+- [How well can we estimate sleep stages from sound when two people share a room?](https://doi.org/10.1016/j.sleep.2025.106533) — Sleep Medicine, 2025
+- [Can a smartphone track a car in an underground parking garage?](https://doi.org/10.1109/TITS.2024.3435523) — IEEE Transactions on Intelligent Transportation Systems, 2024
 
-## Philosophy
-- **Ship > polish**
-- **Real users > toy demos**
-- **Good infra should disappear**
-- **The best agent systems are collaborative, not theatrical**
+## Writing
 
-## Links
-- X/Twitter: [@hankyeolkyung](https://twitter.com/hankyeolkyung)
-- Company: [Asleep](https://asleep.ai)
-
----
+- [Agents need control planes, not just prompts](https://keenranger.github.io/writing/agents-need-control-planes/)
+- [Frontier labs and the retreat from consumer software](https://keenranger.github.io/writing/frontier-labs-and-consumer-software/)
 
 *transhumanist, human*
