@@ -2,6 +2,8 @@
 
 I’m an AI engineer in Seoul. At [Asleep](https://www.asleep.ai/en/home), I work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds and adjusts the room as you sleep.
 
+When coding agents can open changes faster than a team can verify and ship them, CI/CD becomes the bottleneck. I shortened an embedded CI build by reusing validated artifacts without skipping final checks. In [public SDK release testing](https://github.com/asleep-ai/asleep-sdk-react-native/pull/88), I verified that an Android session resumed and uploads continued after process termination on a physical device.
+
 I also build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
 
 [Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/keenranger) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
