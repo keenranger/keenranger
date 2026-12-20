@@ -1,8 +1,8 @@
 # Hankyeol Kyung · 경한결
 
-I’m an AI engineer in Seoul. At [Asleep](https://www.asleep.ai/en/home), I work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds and adjusts the room as you sleep.
+I build faster feedback loops from code change to verified release. I work across platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul. When coding agents can propose changes faster than teams can verify and ship them, CI/CD becomes the bottleneck.
 
-When coding agents can open changes faster than a team can verify and ship them, CI/CD becomes the bottleneck. I shortened an embedded CI build by reusing validated artifacts without skipping final checks. In [public SDK release testing](https://github.com/asleep-ai/asleep-sdk-react-native/pull/88), I verified that an Android session resumed and uploads continued after process termination on a physical device.
+I shortened an embedded CI build by reusing validated artifacts without skipping final checks. My [public SDK release PR](https://github.com/asleep-ai/asleep-sdk-react-native/pull/88) documented Android session recovery and continued uploads after process termination on a physical device. I also work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds.
 
 I also build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
 
