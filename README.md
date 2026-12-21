@@ -1,10 +1,12 @@
 # Hankyeol Kyung · 경한결
 
-I build faster feedback loops from code change to verified release. I work across platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul. When coding agents can propose changes faster than teams can verify and ship them, CI/CD becomes the bottleneck.
+I work on platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul. One question I’ve had to answer is whether fewer factual errors in AI meeting summaries justify a higher cost per meeting.
 
-I shortened an embedded CI build by reusing validated dependency artifacts while keeping the final link and image checks. My [SDK release PR](https://github.com/asleep-ai/asleep-sdk-react-native/pull/88) documents a test on a physical Android device. After process termination, the app restored the same session and uploads continued.
+I changed [Listener.AI’s default summarizer](https://github.com/asleep-ai/listener-ai/pull/261) and kept everyone’s saved choices. In a blind comparison across 11 Korean meetings, LLM judges flagged 22 factual errors with the new model, down from 41. The estimated cost at list prices rose from $0.039 to $0.052 per meeting.
 
-I also work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds. Outside work, I build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
+I also look for ways to save engineers time without losing checks that matter to users. I shortened an embedded CI build by reusing validated dependencies and keeping the final link and image checks. My [SDK release PR](https://github.com/asleep-ai/asleep-sdk-react-native/pull/88) documents a physical Android test where the app recovered the same sleep session after process termination and uploads continued.
+
+I work on [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds. Outside work, I build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
 
 [Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/hankyeol-kyung-851282135/) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
 
