@@ -17,7 +17,7 @@ At work I also help build [SleepHub](https://www.asleep.ai/product/sleephub), a 
 ## Projects
 
 - **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
-- **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** is a preview of an interface for asking ChatGPT Dot a question and reading its reply on Even G2 glasses.
+- **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** is a preview app that links ChatGPT Dot to Even G2 glasses. A message has reached real glasses, and full question-and-reply is still being tested.
 - **[Open Wall](https://github.com/keenranger/open-wall)** combines photos taken from different corners of a room into a single view.
 - **[4anyone](https://github.com/keenranger/capstone_4anyone)** is an earlier C++ project that chooses when to shift a bicycle’s gears based on pedaling cadence.
 
