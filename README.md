@@ -1,14 +1,14 @@
 # Hankyeol Kyung · 경한결
 
-I decide what to build by who is stuck, then choose the technology. I work on platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul, and I like connecting things that were never designed to work together.
+I work on platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul. I build the server behind the sleep coach in [SleepRoutine](https://play.google.com/store/apps/details?id=ai.asleep.android_aaron), a sleep tracker with 50,000+ downloads on Google Play.
 
-Some work you can check for yourself:
+## Selected work
 
-- **Transcripts that show what they missed.** An audit I ran on 102 Listener.AI meeting transcripts found structural defects in 90. The app [now says](https://github.com/asleep-ai/listener-ai/pull/198) when part of a recording produced no text.
-- **A better summary, for about a cent more.** I [changed the default model](https://github.com/asleep-ai/listener-ai/pull/261) and kept everyone’s saved choices. Across 11 Korean meetings, LLM judges flagged 22 factual errors, down from 41, for an estimated 1.3 cents more per meeting.
-- **A night’s recording that can pick up again.** On iPhone, an alarm could end the recording while the app still said it was tracking. I [reproduced it](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) four times out of four on one iPhone, and our React Native SDK [now lets an app resume](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73) when it is reopened.
-- **Release notes that draft themselves.** I built a [public GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that writes the first draft and added it to more than ten company repositories. Each run reports its estimated cost.
-- **A service down for over 70 minutes.** I traced a slow OpenClaw migration to one line. Maintainers of the open-source AI agent [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
+- **An OpenClaw service came back online after a migration stalled for over 70 minutes.** I [traced the stall and recovered the installation](https://github.com/openclaw/openclaw/pull/166066). The maintainers [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
+- **46% fewer factual errors in a meeting-summary evaluation.** Across 11 Korean meetings, LLM judges flagged 22 errors with the new model, down from 41. The improvement cost an estimated 1.3¢ more per meeting. I [changed the default](https://github.com/asleep-ai/listener-ai/pull/261) and preserved users’ saved choices.
+- **More than ten repositories now draft their own release notes.** I built the [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that gives maintainers a first draft from the changes in each release.
+- **Meeting readers can see where a transcript is incomplete.** Listener.AI [marks stretches of audio that produced no text](https://github.com/asleep-ai/listener-ai/pull/198), so readers know where to revisit the recording. The change grew out of my audit of 102 transcripts.
+- **Sleep tracking can resume after an iPhone alarm interrupts recording.** I [reproduced the interruption](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) and our React Native SDK now [lets apps resume on reopen](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73). Recording picks up from that point.
 
 At work I also help build [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds. Outside work, I build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
 
