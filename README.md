@@ -17,7 +17,7 @@ At work I also help build [SleepHub](https://www.asleep.ai/product/sleephub), a 
 ## Projects
 
 - **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
-- **[Gather](https://gatherhome.vercel.app/)**, a home for your AI agents, is a preview that turns a phone, tablet or computer in the room into a hub for the AI you already use. In a test, a photo taken with the unreleased iPhone app reached ChatGPT Dot. Asking aloud on a real phone or tablet is still being tested.
+- **[Gather](https://gatherhome.vercel.app/)** turns a spare phone into your AI’s eyes. Stand it on a shelf and ask, “I’ve got five minutes. Where do I start?” The ChatGPT or Claude you already use takes one look at the room and answers. Free to try in your browser.
 - **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** is a preview app that links ChatGPT Dot to Even G2 glasses. A message has reached real glasses, and full question-and-reply is still being tested.
 - **[Open Wall](https://github.com/keenranger/open-wall)** combines photos taken from different corners of a room into a single view.
 - **[4anyone](https://github.com/keenranger/capstone_4anyone)** is an earlier C++ project that chooses when to shift a bicycle’s gears based on pedaling cadence.
