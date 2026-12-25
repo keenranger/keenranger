@@ -5,8 +5,8 @@ I decide what to build by who is stuck, then choose the technology. I work on pl
 Some work you can check for yourself:
 
 - **Transcripts that show what they missed.** An audit I ran on 102 Listener.AI meeting transcripts found structural defects in 90. The app [now says](https://github.com/asleep-ai/listener-ai/pull/198) when part of a recording produced no text.
-- **A better summary, at a known price.** I [changed the default model](https://github.com/asleep-ai/listener-ai/pull/261) and kept everyone’s saved choices. Across 11 Korean meetings, LLM judges flagged 22 factual errors, down from 41. Estimated cost rose from $0.039 to $0.052 per meeting.
-- **A recording that admits it has stopped.** On iPhone, an alarm could end a night’s recording while the app still said it was tracking. I [reproduced it](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) four times out of four on one iPhone. Our React Native SDK [now lets an app resume](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73) when it is reopened. Sound in between is still lost.
+- **A better summary, for about a cent more.** I [changed the default model](https://github.com/asleep-ai/listener-ai/pull/261) and kept everyone’s saved choices. Across 11 Korean meetings, LLM judges flagged 22 factual errors, down from 41, for an estimated 1.3 cents more per meeting.
+- **A night’s recording that can pick up again.** On iPhone, an alarm could end the recording while the app still said it was tracking. I [reproduced it](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) four times out of four on one iPhone, and our React Native SDK [now lets an app resume](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73) when it is reopened.
 - **Release notes that draft themselves.** I built a [public GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that writes the first draft and added it to more than ten company repositories. Each run reports its estimated cost.
 - **A service down for over 70 minutes.** I traced a slow OpenClaw migration to one line. Maintainers of the open-source AI agent [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
 
@@ -18,7 +18,7 @@ At work I also help build [SleepHub](https://www.asleep.ai/product/sleephub), a 
 
 - **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
 - **[Gather](https://gatherhome.vercel.app/)** turns a spare phone into your AI’s eyes. Stand it on a shelf and ask, “I’ve got five minutes. Where do I start?” The ChatGPT or Claude you already use takes one look at the room and answers. Free to try in your browser.
-- **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** is a preview app that links ChatGPT Dot to Even G2 glasses. A message has reached real glasses, and full question-and-reply is still being tested.
+- **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2)** brings ChatGPT Dot to your Even G2 glasses, so a message can appear right in front of you. The preview starts with a typed question, and you can add voice when you want it.
 - **[Open Wall](https://github.com/keenranger/open-wall)** combines photos taken from different corners of a room into a single view.
 - **[4anyone](https://github.com/keenranger/capstone_4anyone)** is an earlier C++ project that chooses when to shift a bicycle’s gears based on pedaling cadence.
 
