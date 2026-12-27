@@ -1,21 +1,21 @@
 # Hankyeol Kyung · 경한결
 
-I work on platform engineering and MLOps at [Asleep](https://www.asleep.ai/en/home) in Seoul. I build the server behind the sleep coach in [SleepRoutine](https://play.google.com/store/apps/details?id=ai.asleep.android_aaron), a sleep tracker with 50,000+ downloads on Google Play.
+I build and run the server behind [SleepRoutine’s sleep coach](https://play.google.com/store/apps/details?id=ai.asleep.android_aaron) at [Asleep](https://www.asleep.ai/en/home) in Seoul. I also work on device integration, morning reports and voice agents for [SleepHub](https://www.asleep.ai/product/sleephub).
 
 ## Selected work
 
-- **An OpenClaw service came back online after a migration stalled for over 70 minutes.** I [traced the stall and recovered the installation](https://github.com/openclaw/openclaw/pull/166066). The maintainers [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
 - **Meeting summaries with 46% fewer factual errors.** I [replaced Listener.AI’s default summarizer](https://github.com/asleep-ai/listener-ai/pull/261) after an AI-judged blind test on 11 Korean meetings. Errors fell from 41 to 22, for about a cent more per meeting.
+- **Sleep tracking can resume after an iPhone alarm interrupts recording.** I [reproduced the interruption](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) and our React Native SDK now [lets apps resume on reopen](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73). Recording picks up from that point.
 - **More than ten repositories now draft their own release notes.** I built the [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that gives maintainers a first draft from the changes in each release.
 - **Meeting readers can see where a transcript is incomplete.** Listener.AI [marks stretches of audio that produced no text](https://github.com/asleep-ai/listener-ai/pull/198), so readers know where to revisit the recording. The change grew out of my audit of 102 transcripts.
-- **Sleep tracking can resume after an iPhone alarm interrupts recording.** I [reproduced the interruption](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) and our React Native SDK now [lets apps resume on reopen](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73). Recording picks up from that point.
 
-At work I also help build [SleepHub](https://www.asleep.ai/product/sleephub), a bedside device that tracks sleep from breathing sounds. Outside work, I build tools that let AI agents work with things I already use, from Markdown notes to a pair of glasses.
+Outside work, I build tools for AI agents, from Markdown notes to a pair of glasses.
 
 [Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/hankyeol-kyung-851282135/) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
 
 ## Projects
 
+- **An OpenClaw service came back online after a migration stalled for over 70 minutes.** I [traced the stall and recovered the installation](https://github.com/openclaw/openclaw/pull/166066). The maintainers [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
 - **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
 - **[Gather](https://gatherhome.vercel.app/)** delivered an iPhone photo to ChatGPT Dot through its test deployment. Dot described the keyboard, cups and cables on the desk. Explore the project.
 - **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2#quick-start)** put a Codex message in view on Even G2. The preview delivered it through native MCP. Explore the source.
