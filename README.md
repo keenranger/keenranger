@@ -1,15 +1,26 @@
 # Hankyeol Kyung · 경한결
 
-I build and run the server behind [SleepRoutine’s sleep coach](https://play.google.com/store/apps/details?id=ai.asleep.android_aaron) at [Asleep](https://www.asleep.ai/en/home) in Seoul. I also work on device integration, morning reports and voice agents for [SleepHub](https://www.asleep.ai/product/sleephub).
+I build AI systems that understand and interact with the physical world. At [Asleep](https://www.asleep.ai/en/home) in Seoul, I build and run the server behind [SleepRoutine’s sleep coach](https://play.google.com/store/apps/details?id=ai.asleep.android_aaron) and work on voice agents for [SleepHub](https://www.asleep.ai/product/sleephub).
 
 ## Selected work
 
-- **Meeting summaries with 46% fewer factual errors.** I [replaced Listener.AI’s default summarizer](https://github.com/asleep-ai/listener-ai/pull/261) after an AI-judged blind test on 11 Korean meetings. Errors fell from 41 to 22, for about a cent more per meeting.
-- **Sleep tracking can resume after an iPhone alarm interrupts recording.** I [reproduced the interruption](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) and our React Native SDK now [lets apps resume on reopen](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73). Recording picks up from that point.
-- **More than ten repositories now draft their own release notes.** I built the [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that gives maintainers a first draft from the changes in each release.
-- **Meeting readers can see where a transcript is incomplete.** Listener.AI [marks stretches of audio that produced no text](https://github.com/asleep-ai/listener-ai/pull/198), so readers know where to revisit the recording. The change grew out of my audit of 102 transcripts.
+### From radio signals to connected devices
 
-Outside work, I build tools for AI agents, from Markdown notes to a pair of glasses.
+I studied how phones could detect proximity from the Bluetooth signals around them and co-invented a [patented method for verifying contact](https://patents.google.com/patent/US12745964B2/en). At Asleep, I [reverse engineered Bluetooth lighting control](https://keenranger.github.io/projects/#bluetooth-lighting) from an open-source starting point. The lights work without a separate hub. A second product uses the library.
+
+### Bringing AI into everyday products
+
+I work on morning reports and device integration for SleepHub. In open source, I [extended LiveKit Agents](https://github.com/livekit/agents/pull/4511) so developers can stream custom LangGraph events alongside model messages.
+
+### Finding what software misses
+
+An iPhone alarm stopped recording while the app still said it was tracking. I [reproduced the failure](https://github.com/asleep-ai/asleep-sdk-react-native/issues/72) and [enabled React Native apps to resume on reopen](https://github.com/asleep-ai/asleep-sdk-react-native/pull/73). After auditing 102 transcripts, I made Listener.AI [show readers where speech went untranscribed](https://github.com/asleep-ai/listener-ai/pull/198).
+
+I also [changed the default summarizer](https://github.com/asleep-ai/listener-ai/pull/261) after a [blind AI evaluation of 11 Korean meetings](https://keenranger.github.io/writing/evaluating-korean-meeting-summaries/) flagged **46% fewer factual errors** with the new model, from 41 to 22, for about a cent more per meeting.
+
+### Giving people new ways to work with AI
+
+I built [HealthDrop](https://keenranger.github.io/healthdrop/) to ask questions about my sleep and workouts with OpenClaw. At work, I built and rolled out a [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that drafts release notes across more than ten repositories.
 
 [Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/hankyeol-kyung-851282135/) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
 
@@ -24,7 +35,7 @@ Outside work, I build tools for AI agents, from Markdown notes to a pair of glas
 
 ## From radio signals to sleep
 
-Before Asleep, I worked on indoor positioning at [TJLABS](https://www.tjlabscorp.com/). My [master’s thesis at Korea University](https://doi.org/10.23186/korea.000000269018.11009.0001379) explored a way to tell whether two people were near each other by comparing the Bluetooth signals their phones picked up. I studied manufacturing systems and design engineering at Northumbria University.
+Before Asleep, I worked on indoor positioning at [TJLABS](https://www.tjlabscorp.com/). My [master’s thesis at Korea University](https://doi.org/10.23186/korea.000000269018.11009.0001379) examined [Bluetooth contact tracing](https://www.ipnt.or.kr/2021proc/127). I studied manufacturing systems and design engineering at Northumbria University.
 
 Two questions from papers I co-authored still capture what draws me to this work.
 
