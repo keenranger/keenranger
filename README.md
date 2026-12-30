@@ -8,9 +8,13 @@ I build AI systems that understand and interact with the physical world. At [Asl
 
 I studied how phones could detect proximity from the Bluetooth signals around them and co-invented a [patented method for verifying contact](https://patents.google.com/patent/US12745964B2/en). At Asleep, I [reverse engineered Bluetooth lighting control](https://keenranger.github.io/projects/#bluetooth-lighting) from an open-source starting point. The lights work without a separate hub. A second product uses the library.
 
+### Designing APIs that tell developers what happened
+
+In [Asleep’s Python library](https://github.com/asleep-ai/pysleep/pull/14), I made the sleep stage calculator return `None` for unavailable breathing metrics so developers can distinguish missing data from zero. In our [React Native SDK v2](https://github.com/asleep-ai/asleep-sdk-react-native/pull/77), I made failed report queries throw an error so apps can distinguish them from an empty list.
+
 ### Bringing AI into everyday products
 
-I work on morning reports and device integration for SleepHub. In open source, I [extended LiveKit Agents](https://github.com/livekit/agents/pull/4511) so developers can stream custom LangGraph events alongside model messages.
+I work on morning reports and device integration for SleepHub. For recorded meetings in Listener.AI, I [separated transcription from summarization](https://github.com/asleep-ai/listener-ai/pull/196) so people can switch speech recognition providers without changing their summarizer. In open source, I [extended LiveKit Agents](https://github.com/livekit/agents/pull/4511) so developers can stream custom LangGraph events alongside model messages.
 
 ### Finding what software misses
 
@@ -18,16 +22,13 @@ An iPhone alarm stopped recording while the app still said it was tracking. I [r
 
 I also [changed the default summarizer](https://github.com/asleep-ai/listener-ai/pull/261) after a [blind AI evaluation of 11 Korean meetings](https://keenranger.github.io/writing/evaluating-korean-meeting-summaries/) flagged **46% fewer factual errors** with the new model, from 41 to 22, for about a cent more per meeting.
 
-### Giving people new ways to work with AI
-
-I built [HealthDrop](https://keenranger.github.io/healthdrop/) to ask questions about my sleep and workouts with OpenClaw. At work, I built and rolled out a [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that drafts release notes across more than ten repositories.
-
 [Personal site](https://keenranger.github.io/) · [LinkedIn](https://www.linkedin.com/in/hankyeol-kyung-851282135/) · [ORCID](https://orcid.org/0000-0002-3216-4099) · [X](https://x.com/hankyeolkyung)
 
 ## Projects
 
+- At Asleep, I built and rolled out a [GitHub Action](https://github.com/asleep-ai/actions/tree/main/release-notes) that drafts release notes across more than ten repositories.
 - **An OpenClaw service came back online after a migration stalled for over 70 minutes.** I [traced the stall and recovered the installation](https://github.com/openclaw/openclaw/pull/166066). The maintainers [merged a reworked fix](https://github.com/openclaw/openclaw/pull/180469) with me as co-author.
-- **[HealthDrop](https://keenranger.github.io/healthdrop/)** exports Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
+- I built **[HealthDrop](https://keenranger.github.io/healthdrop/)** to export Apple Health records as JSON. Its [OpenClaw skill](https://github.com/keenranger/healthdrop-skills) lets you ask questions about sleep, workouts and heart rate.
 - **[Gather](https://gatherhome.vercel.app/)** delivered an iPhone photo to ChatGPT Dot through its test deployment. Dot described the keyboard, cups and cables on the desk. Explore the project.
 - **[Dots Lens for G2](https://github.com/keenranger/dot-cloud-g2#quick-start)** put a Codex message in view on Even G2. The preview delivered it through native MCP. Explore the source.
 - **[Open Wall](https://github.com/keenranger/open-wall)** combines photos taken from different corners of a room into a single view.
